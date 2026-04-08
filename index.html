@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Github - Search</title>
+    <link rel="shortcut icon" href="styles/images/favicon-32x32.png" type="image/x-icon">
+
+    <link rel="stylesheet" type='text/css' href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <img src="styles/images/github.png" alt="">
+            <h1>Github - Search</h1>
+        </nav>
+        <div>
+            <select id="typeSearch">
+                <option value="repo">Repositório</option>
+                <option value="user" selected>Usuário</option>
+            </select>
+        </div>
+    </header>
+    <main>
+        <h1>Bem vindo a procura Github!</h1>
+        <section id="sectionUser">
+            <span id="erroret">* [ERROR]</span>
+            <h2>Buscar por usuário</h2>
+            <input type="text" id="userSearch" placeholder="Buscar usuário...">
+            <button id="btnUser" onclick="searchUser()">Buscar</button>
+        </section>
+
+        <section id="sectionRepo">
+            <h2>Buscar por repositório</h2>
+            <input type="text" id="repoSearch" placeholder="Buscar repositório...">
+            <button id="btnRepo">Buscar</button>
+        </section>
+
+        <article>
+            <aside id="pre-result">
+                <h1>Seu resultado aparecerá aqui!</h1>
+            </aside>
+            <aside id="result">
+                <img id="foto-perfil" src="styles/images/foto-perfil.jpg" alt="foto-perfil">
+                <h2 id="name">Name</h2>
+                <p id="bio">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Et placeat debitis blanditiis sint ipsum eaque quaerat accusamus animi porro quas reprehenderit, aspernatur distinctio. Quia fugiat, sint delectus vitae ex dolorem!</p>
+                <ul>
+                    <li id="seguidores">#</li>
+                    <li id="repos-publi">#</li>
+                </ul>
+            </aside>
+        </article>
+    </main>
+    <footer>
+        <p>Feito por <a href="https://github.com/cavaleiro-olimpioo">Guilherme Olimpio</a></p>
+    </footer>
+    <script src="scripts/script.js"></script>
+</body>
+</html>
